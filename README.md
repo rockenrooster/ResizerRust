@@ -2,6 +2,13 @@
 
 A high-performance batch image converter written in Rust with a Slint GUI.
 
+> **ResizerRust was an experiment, and it is superseded by [ConvertForm](https://github.com/rockenrooster/ConvertForm).**
+> It was written in Rust (with [ResizerC](https://github.com/rockenrooster/ResizerC)) to see how much faster than
+> [Resizer3](https://github.com/rockenrooster/Resizer3) a native rewrite could be. ConvertForm, the result, converts
+> images, audio and video in one window. New users should start there.
+
+**Download:** the Windows x64 build from the [latest release](https://github.com/rockenrooster/ResizerRust/releases/latest).
+
 ## Features
 
 - Multi-format support: JPG, PNG, WebP, BMP, GIF, TIFF, ICO
